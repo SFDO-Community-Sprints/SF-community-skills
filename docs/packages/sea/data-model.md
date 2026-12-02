@@ -6,15 +6,15 @@ Objects and fields defined in the package source. Standard objects list only the
 
 | Namespace | Source | Commit |
 |---|---|---|
-| `summit` | https://github.com/SFDO-Community/Summit-Events-App | fe81460 |
+| `summit` | https://github.com/SFDO-Community/Summit-Events-App | e677a4e |
 
 ## Objects
 
 | Object | Label | Kind | Fields |
 |---|---|---|---|
 | [`Contact`](#contact) |  | Standard Object (package fields) | 1 |
-| [`summit__Summit_Events__c`](#summit__summit_events__c) | Summit Events | Custom Object | 192 |
-| [`summit__Summit_Events_Appointment_Type__c`](#summit__summit_events_appointment_type__c) | Summit Events Appointment Type | Custom Object | 24 |
+| [`summit__Summit_Events__c`](#summit__summit_events__c) | Summit Events | Custom Object | 193 |
+| [`summit__Summit_Events_Appointment_Type__c`](#summit__summit_events_appointment_type__c) | Summit Events Appointment Type | Custom Object | 26 |
 | [`summit__Summit_Events_Appointments__c`](#summit__summit_events_appointments__c) | Summit Events Appointment | Custom Object | 32 |
 | [`summit__Summit_Events_Contact_Matching_Mapping__mdt`](#summit__summit_events_contact_matching_mapping__mdt) | Summit Events Contact Matching Mapping | Custom Metadata Type | 6 |
 | [`summit__Summit_Events_Email__c`](#summit__summit_events_email__c) | Summit Events Email | Custom Object | 14 |
@@ -77,6 +77,7 @@ Objects and fields defined in the package source. Standard objects list only the
 | `summit__Ask_Company_Organization__c` | Ask Company/Organization | Picklist | values: Do not ask, Ask, Ask and require |  |
 | `summit__Ask_Date_Of_Birth__c` | Ask Date Of Birth | Picklist | values: Do not ask, Ask, Ask and require | Ask for registrants date of birth upon registration. This will be included in matching to the contact record. |
 | `summit__Ask_Dietary_Restrictions__c` | Ask Dietary Restrictions | Picklist | values: Do not ask, Ask, Ask and require | Label for the dietary restriction Dietary Restrictions field in the Registration Form. |
+| `summit__Ask_Email_Confirmation__c` | Ask Email Confirmation | Picklist | values: Do not ask, Ask and require | Ask for email confirmation in Registration Form. |
 | `summit__Ask_Gender__c` | Ask Gender | Picklist | values: Do not ask, Ask, Ask and require | Ask about a registrants gender |
 | `summit__Ask_If_Parent__c` | Ask If Parent | Checkbox |  | Ask whether the person filling out is a parent or student. This will helps when a parent is signing up for a student to come to an event (we then capture both sets of data). |
 | `summit__Ask_Last_Name_As_Student__c` | Ask Last Name As Student | Picklist | values: Do not ask, Ask, Ask and require |  |
@@ -248,6 +249,7 @@ Objects and fields defined in the package source. Standard objects list only the
 | `summit__Appointment_Fee_Additional_Allocation__c` | Appointment Fee Additional Allocation | Lookup | → summit__Summit_Events_Fee_Allocation__c |  |
 | `summit__Appointment_Fee_Allocation__c` | Appointment Fee Allocation | Lookup | → summit__Summit_Events_Fee_Allocation__c |  |
 | `summit__Appointment_Limits__c` | Appointment Limits | Picklist | values: 1, 2, 3, 4, 5 | The amount of appointments that can be made by this appointment type. Example Lunch would only be once, but you could have multiple coach visit (but you want a limit). |
+| `summit__Appointment_Registrations_Limit__c` | Appointment Registrations Limit | Number |  |  |
 | `summit__Appointment_Type__c` | Appointment Type | Picklist |  |  |
 | `summit__Appointment_Type_Status__c` | Appointment Type Status | Picklist | values: Active, Inactive | If an appointment is inactive it will cease to an option on all event instances. Defaults to active. |
 | `summit__Auto_add_building__c` | Auto add building | Picklist |  | Auto assign this building to a requested appointment. |
@@ -260,6 +262,7 @@ Objects and fields defined in the package source. Standard objects list only the
 | `summit__Day_of_Week_Availability__c` | Day of Week Availability | MultiselectPicklist | values: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday | This option will only be available on the defined days of the week. It will be available all days if no items are selected. |
 | `summit__Description__c` | Description | Html |  | Rich text description of event that can include links and formatting. |
 | `summit__Do_Not_Show_Time__c` | Do Not Show Time | Checkbox |  | Do not show this appointment's time on itinerary generation. |
+| `summit__Enforce_Registrations_Limit__c` | Enforce Registrations Limit | Checkbox |  |  |
 | `summit__Registrant_Input__c` | Registrant Input | Picklist | values: Custom pick list, Required custom pick list, Required text box, Text box | Optional: Choose a type of input you wish to record from the registrant upon appointment registration. |
 | `summit__Required_Appointment__c` | Required Appointment | Checkbox |  | When checked the client is required to choose this appointment and any choices related to it. |
 | `summit__Restrict_To_Instance_Title__c` | Restrict To Instance Title | Lookup | → summit__Summit_Events_Instance__c | Appointment type to only be shown on Summit Events Instances with matching titles to instance selected here. All other instance with non-matching titles will not include this appointment. |

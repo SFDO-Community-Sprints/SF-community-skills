@@ -6,7 +6,7 @@ Objects and fields defined in the package source. Standard objects list only the
 
 | Namespace | Source | Commit |
 |---|---|---|
-| `dlrs` | https://github.com/SFDO-Community/declarative-lookup-rollup-summaries | 5e27e27 |
+| `dlrs` | https://github.com/SFDO-Community/declarative-lookup-rollup-summaries | 3b8bac1 |
 
 ## Objects
 
