@@ -6,7 +6,7 @@ Objects and fields defined in the package source. Standard objects list only the
 
 | Namespace | Source | Commit |
 |---|---|---|
-| (none) | https://github.com/SFDO-Community-Sprints/Membership-Essentials-App | 24b4181 |
+| (none) | https://github.com/SFDO-Community-Sprints/Membership-Essentials-App | 90a713f |
 
 ## Objects
 
